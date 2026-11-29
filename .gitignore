@@ -34,3 +34,6 @@ Thumbs.db
 .airpoint/
 logs/
 scripts/.airpoint_pids.json
+
+# Screen recordings written by scripts/dyne-studio-audit-browser-suite.cjs
+artifacts/*/evidence/recording/
